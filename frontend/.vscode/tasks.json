@@ -1,0 +1,14 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Install dependencies (Next.js, Tailwind, Axios, JWT)",
+			"type": "shell",
+			"command": "npm install next@latest react@latest react-dom@latest typescript @types/react @types/node tailwindcss postcss autoprefixer axios jwt-decode",
+			"args": [],
+			"isBackground": false,
+			"problemMatcher": [],
+			"group": "build"
+		}
+	]
+}
